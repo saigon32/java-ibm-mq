@@ -1,5 +1,12 @@
 # Proyecto Base Implementando Clean Architecture
 
+video: https://www.youtube.com/watch?v=ZTXQq9hxlV8
+
+comunica una aplicacion de colas, este microservicio emite mensajeria y java-mq-response recibe procesa y responde, para ver el correcto funcionamiento se deben subir ambos microservicios
+
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/05101770-1a47-4ec5-9fdd-a4cfc4f1b042" />
+
+
 ## Antes de Iniciar
 
 Empezaremos por explicar los diferentes componentes del proyectos y partiremos de los componentes externos, continuando con los componentes core de negocio (dominio) y por último el inicio y configuración de la aplicación.
